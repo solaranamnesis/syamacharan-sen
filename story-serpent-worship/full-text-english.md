@@ -8,13 +8,13 @@
 
 ---
 
-# [A Story of Serpent-Worship.]()
+# [A Story of Serpent-Worship.](#a-story-of-serpent-worship-2)
 
-## [_The Manasā, or Nāga Pañchamī Ceremony._]()
+## [_The Manasā, or Nāga Pañchamī Ceremony._](#the-manasā-or-nāga-pañchamī-ceremony-1)
 
-## [The Tale.]()
+## [The Tale.](#the-tale-1)
 
-### [The Divine-human Relationship.]()
+### [The Divine-human Relationship.](#the-divine-human-relationship-1)
 
 ---
 
