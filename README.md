@@ -4,7 +4,7 @@ Public Domain Works by Syamacharan Sen (1800s-1900s?).
 
 ## A Story of Serpent Worship.
 
-[Tamil - Plain Text](story-serpent-worship/full-text-english.md)  
-Tamil - PDF | Biolinum | Atkinson | Cursive | Aurical  
-English - Plain Text  
+[English - Plain Text](story-serpent-worship/full-text-english.md)  
 English - PDF | Biolinum | Atkinson | Cursive | Aurical  
+French - Plain Text  
+French - PDF | Biolinum | Atkinson | Cursive | Aurical  
