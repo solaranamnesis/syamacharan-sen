@@ -4,7 +4,9 @@
 
 ### Extracted from the _Journal of the Buddhist Text Society of India_.
 
-## 1894.
+## Calcutta.
+
+### 1894.
 
 ---
 
