@@ -1,6 +1,6 @@
 # A Story of Serpent Worship.
 
-[Tamil - Plain Text](full-text-english.md)  
-Tamil - PDF | Biolinum | Atkinson | Cursive | Aurical  
-English - Plain Text  
+[English - Plain Text](full-text-english.md)  
 English - PDF | Biolinum | Atkinson | Cursive | Aurical  
+French - Plain Text  
+French - PDF | Biolinum | Atkinson | Cursive | Aurical  
